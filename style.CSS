@@ -1,0 +1,53 @@
+body{
+    font-family: Open sans, Calibri;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header{
+    background-color: cadetblue ;
+    color:#f9f9f9;
+    text-align: center;
+    padding: 20px;
+    font-family: Broadway; -apple-system, Broadway, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+}
+
+main{
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 30px;
+}
+
+article{
+    background-color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8 px;
+    box-shadow: 0 0 3px black;
+}
+
+footer{
+    text-align: center;
+    background-color: cadetblue;
+    color: white;
+    padding: 10px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+img{
+  background-color: seashell ;  
+  display: block;
+  margin: 20px auto;
+  width: 200px;     /* tamanho controlado */
+  height: 200px;     /* mantém proporção */
+  max-width: 100%;  /* garante que não ultrapasse o tamanho da tela */
+  border-radius: 50%;
+  object-fit: cover;
+}
